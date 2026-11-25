@@ -13,6 +13,7 @@
   "archiphase",
   "archiplan",
   "architraffic",
+  "architrafic",
   "archivision",
   "blackout-protocol",
   "driftline",
@@ -268,5 +269,5 @@
    }
   ]
  },
- "generated": "2026-11-20T07:51:07+00:00"
+ "generated": "2026-11-25T14:21:43+00:00"
 }
